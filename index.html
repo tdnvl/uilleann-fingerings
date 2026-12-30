@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uilleann pipes fingerings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carrois+Gothic&family=Carrois+Gothic+SC&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="rail">
+    <h1>Uilleann pipes fingerings</h1>
+
+    <div class="group">
+      <div class="modes" role="group" aria-label="Diagram type">
+        <button type="button" data-mode="single">Single fingering</button>
+        <button type="button" data-mode="sequence">Sequence</button>
+      </div>
+      <div id="count-group" hidden>
+        <p class="label" id="count-label">Number of fingerings</p>
+        <div class="segments numbers" role="group" aria-labelledby="count-label">
+          <button type="button" data-count="2">2</button>
+          <button type="button" data-count="3">3</button>
+          <button type="button" data-count="4">4</button>
+          <button type="button" data-count="5">5</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="group">
+      <p class="label">Holes</p>
+      <div class="pair">
+        <button type="button" class="button" id="close-all">Close all</button>
+        <button type="button" class="button" id="open-all">Open all</button>
+      </div>
+      <button type="button" class="button" id="undo">Undo</button>
+    </div>
+
+    <div class="group">
+      <p class="label" id="bg-label">Image background</p>
+      <div class="segments" role="group" aria-labelledby="bg-label">
+        <button type="button" data-background="white">White</button>
+        <button type="button" data-background="transparent">Transparent</button>
+      </div>
+      <button type="button" class="button primary" id="export">Export PNG</button>
+      <p class="status" id="status" role="status"></p>
+    </div>
+  </aside>
+
+  <main>
+    <div class="board" id="board">
+      <div class="guide" aria-hidden="true">
+        <span data-y="15">Thumb</span>
+        <span data-y="113">Left hand</span>
+        <span data-y="309.5">Right hand</span>
+        <span data-y="454">Bottom of chanter</span>
+      </div>
+      <div class="hand-line" data-y="199" aria-hidden="true"></div>
+      <div class="fingerings" id="fingerings"></div>
+    </div>
+  </main>
+</body>
+</html>
